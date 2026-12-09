@@ -7,7 +7,9 @@ authors = [
     { name = "DoleschalLukas", email = "s2510929007@fhooe.at" }
 ]
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "numpy>=2.4.6",
+]
 
 [project.scripts]
 capstone-tis = "capstone_tis:main"
