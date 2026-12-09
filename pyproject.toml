@@ -1,0 +1,17 @@
+[project]
+name = "capstone-tis"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "DoleschalLukas", email = "s2510929007@fhooe.at" }
+]
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+capstone-tis = "capstone_tis:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
